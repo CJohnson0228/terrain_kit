@@ -1,0 +1,18 @@
+# Every Blender 4.2+ extension needs this file. Blender reads it to know what the add-on is.
+schema_version = "1.0.0"
+
+# `id` must match the folder name Blender sees in extensions/user_default/.
+id = "terrain_kit"
+version = "0.1.0"
+name = "Terrain Kit"
+tagline = "Node-based heightmap terrain generation"
+maintainer = "Chris"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+
+# Extensions must declare what they touch outside Blender.
+[permissions]
+files = "Export heightmaps to disk"
